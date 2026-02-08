@@ -8,6 +8,8 @@ Wooden tools are not craftable, meaning that stone tools are the first tier. Cra
 Because the day/night cycle is twice as long, you should have plenty of time to survey your surroundings and find a suitable base location. Take some time to read through the guidebook, if you wish (this wiki is just a more in-depth version of the guidebook anyway).
 
 <img alt="Guidebook" src="https://github.com/user-attachments/assets/a19ff363-44d3-442a-b64f-ca952d8e3b6d" />
+
+
 _An example guidebook page_
 
 
