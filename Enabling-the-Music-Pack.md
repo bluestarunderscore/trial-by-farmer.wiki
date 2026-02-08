@@ -5,7 +5,11 @@ The music pack has its own Modrinth page both because of file size constraints, 
 ## If in a world
 
 1. Run the `/reactivemusic` command.
+<img alt="command" src="https://github.com/user-attachments/assets/544f7821-6dc7-4cb3-a19e-50f72d60e1cb" />
+
+
 2. Select the music pack in Reactive Music's UI.
+<img alt="Selecting the music pack" src="https://github.com/user-attachments/assets/1170af57-bc4a-4bf5-8426-43355f9bd234" />
 
 ## If in the main menu
 
