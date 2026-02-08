@@ -3,7 +3,7 @@ Your first order of business after spawning is to collect rocks and sticks off t
 
 Wooden tools are not craftable, meaning that stone tools are the first tier. Craft 12 rocks into 3 cobblestone, and use that cobblestone to craft a **stone pickaxe** in a crafting table. Then, mine some more stone to complete as much of the stone tool set as you wish.
 
-Because the day/night cycle is twice as long, you should have plenty of time to survey your surroundings and find a suitable base location.
+Because the day/night cycle is twice as long, you should have plenty of time to survey your surroundings and find a suitable base location. Take some time to read through the guidebook, if you wish (this wiki is just a more in-depth version of the guidebook anyway).
 
 ## Your First Base
 Because zombies and other monsters are capable of breaking wooden blocks, your first base will ideally have an outer layer of cobblestone. To start with, a small cobblestone box with a copper door should be sufficient.
