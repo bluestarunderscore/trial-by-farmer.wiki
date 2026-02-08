@@ -8,4 +8,4 @@ Because the day/night cycle is twice as long, you should have plenty of time to 
 ## Your First Base
 Because zombies and other monsters are capable of breaking wooden blocks, your first base will ideally have an outer layer of cobblestone. To start with, a small cobblestone box with a copper door should be sufficient.
 
-A crafting table, furnace, and mill stone are the first workstation blocks you'll want to have. Mill stones are key to following the progression path.
+A crafting table, furnace, and mill stone are the first workstation blocks you'll want to have, along with a decent amount of chests.
