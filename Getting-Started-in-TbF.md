@@ -12,6 +12,10 @@ Because the day/night cycle is twice as long, you should have plenty of time to 
 
 _An example guidebook page_
 
+## Seeds, Food and Ores
+When exploring you should collect as much Coal, Copper, Iron and Tin as possible because you'll need a lot of these in the early game. Gold and Silver can be found in some structures' chests as well. Coal is a requirement to make Steel later, so set aside some for that purpose. Copper and Tin will primarily be used for Bronze at first.
+
+Bean seeds are the only seeds that will drop from grass without a hoe. You'll need wheat and hemp seeds (dropped from regular grass).
 
 ## Your First Base
 Because zombies and other monsters are capable of breaking wooden blocks, your first base will ideally have an outer layer of cobblestone. To start with, a small cobblestone box with a copper door should be sufficient.
