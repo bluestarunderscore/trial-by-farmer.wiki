@@ -17,6 +17,8 @@ When exploring you should collect as much Coal, Copper, Iron and Tin as possible
 
 Bean seeds are the only seeds that will drop from grass without a hoe. You'll need wheat and hemp seeds (dropped from regular grass).
 
+Early-game meals grant reduced hunger and saturation compared to vanilla because of how many new crops there are. Finding and planting a wide variety of fruits and vegetables is a must.
+
 ## Your First Base
 Because zombies and other monsters are capable of breaking wooden blocks, your first base will ideally have an outer layer of cobblestone. To start with, a small cobblestone box with a copper door should be sufficient.
 
