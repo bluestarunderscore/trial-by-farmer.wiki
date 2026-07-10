@@ -9,7 +9,7 @@ The zombie AI also tries to dig into your base from underground, so I typically 
 
 You need a hoe. I made the hoe a requirement for seed drops because otherwise the inventory gets cluttered when clearing out a building area.
 
-### Why is food so hard to come by?
+### Why is food so hard to come by and why are raw ingredients nerfed?
 
 This is something I might revisit in a future update, but currently the point is to provide an incentive to rush Steel for the cooking pot. Before you get Steel, chucking a ton of random things into a Copper Cooking Pot (that has water in it and a campfire below) makes a mixed stew that alleviates the early-game food problem but is not stackable.
 
